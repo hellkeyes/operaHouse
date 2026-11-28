@@ -1,13 +1,9 @@
-import { HouseHistorySection } from './HouseHistorySection';
-import { CommitmentsSection } from './CommitmentsSection';
 import { StagesSection } from './StagesSection';
 
 export function Spaces({ onNavigate }) {
   return (
-    <>
-      <HouseHistorySection />
-      <CommitmentsSection />
+    <div className="spaces-only-top">
       <StagesSection onNavigate={onNavigate} />
-    </>
+    </div>
   );
 }

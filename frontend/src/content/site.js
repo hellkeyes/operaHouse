@@ -8,5 +8,6 @@ export const siteContent = {
     { label: 'Home', path: '/' },
     { label: 'Season', path: '/season' },
     { label: 'Spaces', path: '/spaces' },
+    { label: 'About', path: '/about' },
   ],
 };

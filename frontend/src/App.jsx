@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react';
 import { Layout } from './components/Layout';
 import { Home } from './pages/home/Home';
 import { Spaces } from './pages/spaces/Spaces';
+import { About } from './pages/about/About';
 import { spacesContent } from './content/spaces';
+import { aboutContent } from './content/about';
 import { siteContent } from './content/site';
 
 function getPathFromLocation() {
@@ -21,10 +23,15 @@ function App() {
   }, []);
 
   useEffect(() => {
-    document.title =
-      pathname === '/spaces'
-        ? spacesContent.pageTitle
-        : `${siteContent.houseName} — ${siteContent.seasonLabel}`;
+    if (pathname === '/spaces') {
+      document.title = spacesContent.pageTitle;
+      return;
+    }
+    if (pathname === '/about') {
+      document.title = aboutContent.pageTitle;
+      return;
+    }
+    document.title = `${siteContent.houseName} — ${siteContent.seasonLabel}`;
   }, [pathname]);
 
   const navigate = (target) => {
@@ -56,6 +63,9 @@ function App() {
   const renderPage = () => {
     if (pathname === '/spaces') {
       return <Spaces onNavigate={navigate} />;
+    }
+    if (pathname === '/about') {
+      return <About onNavigate={navigate} />;
     }
     return <Home onNavigate={navigate} />;
   };

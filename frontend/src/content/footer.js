@@ -1,26 +1,6 @@
-export interface FooterLink {
-  label: string;
-  href: string;
-}
-
-export interface FooterColumn {
-  heading: string;
-  links: FooterLink[];
-}
-
-export interface FooterContent {
-  brandMark: string;
-  houseName: string;
-  houseSummary: string;
-  columns: FooterColumn[];
-  recordsHeading: string;
-  records: string[];
-  colophonLeft: string;
-  motto: string;
-}
 
 /* Footer copy and colophon metadata (fictional seed data). */
-export const footerContent: FooterContent = {
+export const footerContent = {
   brandMark: 'Vesper',
   houseName: 'The Vesper Opera House',
   houseSummary:

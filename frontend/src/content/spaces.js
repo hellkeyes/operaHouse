@@ -46,7 +46,7 @@ export const spacesContent = {
       capacity: '812 seats',
       character: 'Horseshoe auditorium, three gilded tiers, the house’s signature room.',
       detail:
-        'Built with the original 1789 subscription, the Main Hall carries full orchestral repertoire and large-scale revivals across three shallow tiers.',
+        'Opened with the house in 1789, the Main Hall carries full orchestral repertoire and large-scale revivals across three shallow tiers.',
       image: {
         src: mainHallImg,
         alt: 'Three gilded tiers and candlelit boxes inside The Main Hall',
