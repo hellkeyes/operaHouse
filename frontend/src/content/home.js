@@ -60,7 +60,7 @@ export const homeContent = {
         },
         align: 'right',
         actionLabel: 'Book the night',
-        href: '#show-chamber-of-ash',
+        href: '/shows/chamber-of-ash',
       },
       {
         id: 'requiem-for-a-glasshouse',
@@ -77,7 +77,7 @@ export const homeContent = {
         },
         align: 'left',
         actionLabel: 'Book the night',
-        href: '#show-requiem-for-a-glasshouse',
+        href: '/shows/requiem-for-a-glasshouse',
       },
       {
         id: 'the-lantern-keeper',
@@ -94,7 +94,7 @@ export const homeContent = {
         },
         align: 'right',
         actionLabel: 'Book the night',
-        href: '#show-the-lantern-keeper',
+        href: '/shows/the-lantern-keeper',
       },
     ],
   },

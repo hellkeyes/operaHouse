@@ -3,12 +3,20 @@ import { Layout } from './components/Layout';
 import { Home } from './pages/home/Home';
 import { Spaces } from './pages/spaces/Spaces';
 import { About } from './pages/about/About';
+import { ShowPage } from './pages/shows/ShowPage';
 import { spacesContent } from './content/spaces';
 import { aboutContent } from './content/about';
+import { showsContent } from './content/shows';
 import { siteContent } from './content/site';
 
 function getPathFromLocation() {
   return window.location.pathname || '/';
+}
+
+function getShowIdFromPath(pathname) {
+  if (!pathname.startsWith('/shows/')) return null;
+  const slug = pathname.slice('/shows/'.length).split('/')[0];
+  return slug || null;
 }
 
 function App() {
@@ -29,6 +37,14 @@ function App() {
     }
     if (pathname === '/about') {
       document.title = aboutContent.pageTitle;
+      return;
+    }
+    const showId = getShowIdFromPath(pathname);
+    if (showId) {
+      const matchedShow = showsContent.items.find((item) => item.id === showId);
+      document.title = matchedShow
+        ? `${matchedShow.title} — ${siteContent.houseName}`
+        : siteContent.houseName;
       return;
     }
     document.title = `${siteContent.houseName} — ${siteContent.seasonLabel}`;
@@ -66,6 +82,10 @@ function App() {
     }
     if (pathname === '/about') {
       return <About onNavigate={navigate} />;
+    }
+    const showId = getShowIdFromPath(pathname);
+    if (showId) {
+      return <ShowPage showId={showId} onNavigate={navigate} />;
     }
     return <Home onNavigate={navigate} />;
   };

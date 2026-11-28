@@ -1,6 +1,7 @@
 import { homeContent } from '../../content/home';
+import { handleClientNavigation } from '../../utils/navigation';
 
-export function OngoingShowsSection() {
+export function OngoingShowsSection({ onNavigate }) {
   const { ongoingShows } = homeContent;
 
   return (
@@ -37,7 +38,11 @@ export function OngoingShowsSection() {
               </p>
               <p className="show-description">{show.description}</p>
               <div className="show-actions">
-                <a href={show.href} className="btn-oxblood">
+                <a
+                  href={show.href}
+                  className="btn-oxblood"
+                  onClick={(event) => handleClientNavigation(event, show.href, onNavigate)}
+                >
                   {show.actionLabel}
                 </a>
               </div>

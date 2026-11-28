@@ -9,7 +9,7 @@ export function Home({ onNavigate }) {
     <>
       <HeroSection />
       <HouseIntroSection onNavigate={onNavigate} />
-      <OngoingShowsSection />
+      <OngoingShowsSection onNavigate={onNavigate} />
       <PatronageSection onNavigate={onNavigate} />
       <NewsletterSection />
     </>
