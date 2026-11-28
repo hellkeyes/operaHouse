@@ -1,0 +1,32 @@
+:root {
+  /* Palette — Dark Academia (from operahouse-frontend.md) */
+  --color-ink: #14110f;
+  --color-footer-bg: #0b0908;
+  --color-leather: #1e1a17;
+  --color-parchment: #ede3cf;
+  --color-vellum: #b9ac93;
+  --color-oxblood: #6e1f24;
+  --color-oxblood-hover: #81262c;
+  --color-brass: #b08d57;
+  --color-smoke: #3a342e;
+
+  /* Typography */
+  --font-royal: "Cinzel", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "EB Garamond", Georgia, "Times New Roman", serif;
+
+  /* Type Scale */
+  --text-xs: 0.85rem;
+  --text-sm: 0.95rem;
+  --text-base: 1.05rem;
+
+  /* Container & Measure */
+  --container-max: 76rem;
+  --gutter-x: clamp(1.25rem, 4vw, 3rem);
+  --measure-reading: 58ch;
+
+  /* Motion — slow fades only (300–600ms per AGENTS.md) */
+  --transition-slow: 360ms ease;
+  --transition-fade: 520ms ease;
+}
+
