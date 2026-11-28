@@ -28,7 +28,13 @@ export function ShowDetailView({ show, labels, onNavigate }) {
               </div>
 
               <div className="show-detail-cta">
-                <a href="#show-reservations" className="btn-oxblood">
+                <a
+                  href={`/shows/${show.id}/seats`}
+                  className="btn-oxblood"
+                  onClick={(event) =>
+                    handleClientNavigation(event, `/shows/${show.id}/seats`, onNavigate)
+                  }
+                >
                   {labels.reserveLabel}
                 </a>
               </div>
@@ -89,12 +95,23 @@ export function ShowDetailView({ show, labels, onNavigate }) {
             <div className="show-venue-col">
               <span className="show-meta-label">{labels.scheduleLabel}</span>
               <ul className="show-dates-list">
-                {show.venue.dates.map((entry) => (
-                  <li key={`${entry.date}-${entry.time}`} className="show-date-row">
-                    <span>{entry.date}</span>
-                    <span className="show-date-time">{entry.time}</span>
-                  </li>
-                ))}
+                {show.venue.dates.map((entry, idx) => {
+                  const dateHref = `/shows/${show.id}/seats?date=${idx}`;
+                  return (
+                    <li key={`${entry.date}-${entry.time}`}>
+                      <a
+                        href={dateHref}
+                        className="show-date-row show-date-row--link"
+                        onClick={(event) =>
+                          handleClientNavigation(event, dateHref, onNavigate)
+                        }
+                      >
+                        <span>{entry.date}</span>
+                        <span className="show-date-time">{entry.time}</span>
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
 
               <span className="show-meta-label show-meta-label--spaced">

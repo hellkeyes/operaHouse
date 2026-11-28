@@ -44,6 +44,7 @@ export const showsContent = {
         alt: 'Two figures in Chamber of Ash on the darkened Main Hall stage',
       },
       venue: {
+        hallId: 'main-hall',
         name: 'The Main Hall',
         href: '/spaces#main-hall',
         capacity: '812 seats across three gilded horseshoe tiers',
@@ -84,6 +85,7 @@ export const showsContent = {
         alt: 'Veiled ensemble scene from Requiem for a Glasshouse',
       },
       venue: {
+        hallId: 'chapel-room',
         name: 'The Chapel Room',
         href: '/spaces#chapel-room',
         capacity: '180 seats within unplastered stone walls',
@@ -124,6 +126,7 @@ export const showsContent = {
         alt: 'Ensemble encircling the central protagonist in The Lantern Keeper',
       },
       venue: {
+        hallId: 'lantern-studio',
         name: 'The Lantern Studio',
         href: '/spaces#lantern-studio',
         capacity: '60 seats in the original roof lantern tower',

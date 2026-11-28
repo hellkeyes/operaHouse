@@ -1,4 +1,4 @@
-:root {
+@theme {
   /* Palette — Dark Academia (from operahouse-frontend.md) */
   --color-ink: #14110f;
   --color-footer-bg: #0b0908;
@@ -14,6 +14,10 @@
   --font-royal: "Cinzel", "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body: "EB Garamond", Georgia, "Times New Roman", serif;
+}
+
+:root {
+  --color-brass-muted: rgba(176, 141, 87, 0.45);
 
   /* Type Scale */
   --text-xs: 0.85rem;
@@ -29,4 +33,3 @@
   --transition-slow: 360ms ease;
   --transition-fade: 520ms ease;
 }
-
